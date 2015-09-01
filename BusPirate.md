@@ -17,7 +17,6 @@ There are two main versions of the Bus Pirate. Make, in general this wiki deals 
 ## Assembly
 
 ![](https://farm1.staticflickr.com/305/19543739091_c6c4e80f7e_k.jpg)
-![](https://farm1.staticflickr.com/491/18917472404_d7e9aec663_k.jpg)
 ![](https://farm1.staticflickr.com/565/20630715220_c39024982f_k.jpg)
 
 ## Features
