@@ -99,6 +99,11 @@ Plug Tag-Connect cable into ICED PCB
 
 ***
 
+![](https://farm1.staticflickr.com/673/20196147244_942f829489_k.jpg)
+Plug USB 3.0 Micro B connector into the ICED PCB
+
+***
+
 ***ICED-R***
 ![](https://farm6.staticflickr.com/5814/20427716313_f9ccc8e8cf_k.jpg)
 Type `ICED-R.flash` then press Enter.
