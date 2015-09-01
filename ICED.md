@@ -47,6 +47,7 @@ If you do not see this message, try running the command one more time. Make sure
 
 ## Detailed Instructions
 
+### Setup
 ![](https://farm1.staticflickr.com/573/20196095404_4398f163ab_k.jpg)
 
 ***
@@ -70,7 +71,43 @@ Wait for login screen, press Enter.
 
 TODO
 Username: flash
+
 Password: flash
 
 ***
 
+![](https://farm6.staticflickr.com/5661/20630705960_d1d9954f68_k.jpg)
+![](https://farm6.staticflickr.com/5636/20630707690_b9176ebb45_k.jpg)
+Plug-in USB 3.0 Micro-B Cable
+
+***
+
+![](https://farm1.staticflickr.com/565/20630715220_c39024982f_k.jpg)
+![](https://farm1.staticflickr.com/667/20825827851_1bdca4e7fd_k.jpg)
+![](https://farm6.staticflickr.com/5630/20632016139_b64ba9e10b_k.jpg)
+Plug flasher into USB
+
+### Flashing
+
+![](https://farm6.staticflickr.com/5639/20630712580_32ab42467b_k.jpg)
+![](https://farm6.staticflickr.com/5726/20196160034_c673e27304_k.jpg)
+![](https://farm6.staticflickr.com/5775/20630787828_7f0ffd7dce_k.jpg)
+![](https://farm1.staticflickr.com/668/20630791798_a413770e59_k.jpg)
+Plug Tag-Connect cable into ICED PCB
+
+***
+
+***ICED-R***
+TODO
+Type `ICED-R.flash` then press Enter.
+
+***ICED-L***
+TODO
+Type `ICED-L.flash` then press Enter.
+
+***
+
+![](https://farm6.staticflickr.com/5723/20809348822_86d653acd8_k.jpg)
+![](https://farm1.staticflickr.com/599/20196235234_3f027b3bd0_k.jpg)
+![](https://farm1.staticflickr.com/775/20630781160_b99b5cc1ab_k.jpg)
+Success, if orange debug led is on, LCD logo with white backlight, and prompt says 'was successfully flash'.
