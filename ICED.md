@@ -36,7 +36,8 @@ ICED-L.flash
 
 Wait for flashing to complete.
 If flashing is successful, you will see the following things:
-* Orange/Yellow debug led flash, then stay lit
+* Orange debug led flash, then stay lit
+* LCD is on with logo, backlight is White
 * The screen will show that the file flashed successfully.
 ```bash
 /usr/local/kiibohd/<Firmware>/<Firmware>_firmware.<git rev>.dfu.bin - <git rev> - mk20dx256vlh7 was successfully flashed to 1c11:b04d
@@ -64,12 +65,13 @@ Turn on, make sure light turns on.
 
 ***
 
-TODO
+![](https://farm6.staticflickr.com/5824/20861931819_08d3e3409d_k.jpg)
+![](https://farm1.staticflickr.com/675/20427680393_f53a0b8e44_k.jpg)
 Wait for login screen, press Enter.
 
 ***
 
-TODO
+![](https://farm6.staticflickr.com/5650/21048740065_744dff8874_k.jpg)
 Username: flash
 
 Password: flash
@@ -98,11 +100,11 @@ Plug Tag-Connect cable into ICED PCB
 ***
 
 ***ICED-R***
-TODO
+![](https://farm6.staticflickr.com/5814/20427716313_f9ccc8e8cf_k.jpg)
 Type `ICED-R.flash` then press Enter.
 
 ***ICED-L***
-TODO
+![](https://farm6.staticflickr.com/5670/21048747915_bb80ade188_k.jpg)
 Type `ICED-L.flash` then press Enter.
 
 ***
