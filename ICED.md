@@ -117,4 +117,4 @@ Type `ICED-L.flash` then press Enter.
 ![](https://farm6.staticflickr.com/5723/20809348822_86d653acd8_k.jpg)
 ![](https://farm1.staticflickr.com/599/20196235234_3f027b3bd0_k.jpg)
 ![](https://farm1.staticflickr.com/775/20630781160_b99b5cc1ab_k.jpg)
-Success, if orange debug led is on, LCD logo with white backlight, and prompt says 'was successfully flash'.
+Success, if orange debug led is on, LCD logo with white backlight, and prompt says 'was successfully flashed'.
