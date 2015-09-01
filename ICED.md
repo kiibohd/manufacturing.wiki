@@ -4,6 +4,14 @@ This wiki details how to flash the production bootloader and firmware onto a bla
 
 The Infinity ErgoDox has **two** different halves, each with their own firmware. Remember to flash each side with the correct firmware. The Bootloader is the same, so it's easy to correct (even without the flasher) if you flash one of the halves incorrectly.
 
+## Needed Equipment
+
+* Computer (Flashing station)
+  * Manufacturing tools installed
+  * Minimum 2 USB ports
+* Flasher (e.g. [Bus Pirate](../BusPirate))
+* USB 2.0 (or 3.0) Micro B to A cable
+
 ## Quick Instructions
 
 ### Setup
