@@ -77,7 +77,7 @@ Password: flash
 
 ***
 
-TODO
+![](https://farm1.staticflickr.com/725/20630919538_cd33a4a5a2_k.jpg)
 
 Plug-in USB 2.0 Micro-B Cable
 
@@ -90,25 +90,24 @@ Plug flasher into USB
 
 ### Flashing
 
-TODO
+![](https://farm1.staticflickr.com/658/23487324505_49c236fcf5_k.jpg)
 
 Plug Tag-Connect cable into WF PCB
 
 ***
 
-TODO
+![](https://farm6.staticflickr.com/5796/23119324809_7399b50af3_k.jpg)
 
 Plug USB 2.0 Micro B connector into the WF PCB
 
 ***
 
-TODO
+![](https://farm6.staticflickr.com/5730/23404834671_4b5c9b66c9_k.jpg)
 
 Type `WF.flash` then press Enter.
 
 ***
 
-TODO
-
-![](https://farm1.staticflickr.com/775/20630781160_b99b5cc1ab_k.jpg)
+![](https://farm6.staticflickr.com/5753/23487349195_586ebebadc_k.jpg)
+![](https://farm1.staticflickr.com/667/22859039424_af8bcb3f4e_k.jpg)
 Success, if orange debug led is on, and prompt says 'was successfully flashed'.
