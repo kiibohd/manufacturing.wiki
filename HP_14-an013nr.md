@@ -1,4 +1,4 @@
-This wiki describes how to setup an HP 14-an013nr as an Arch Linux system ready for flashing Kiibohd firmware and bootloader.
+This wiki describes how to setup an [HP 14-an013nr](https://www.amazon.com/gp/product/B01F4ZG68A/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B000JCUCYI&linkCode=as2&tag=inpclu-20&linkId=KT5RUBILP7KPT5ZK) as an Arch Linux system ready for flashing Kiibohd firmware and bootloader.
 
 Unlike the [Asus X205TA](x205ta_Arch) this is much more straight-forward and everything works out of the box with a standard install.
 
