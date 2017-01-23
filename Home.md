@@ -20,3 +20,6 @@ Most of this information is here only for convenience. It's really only useful i
 * [IC60 - Infinity 60%](IC60)
 * [ICED - Infinity ErgoDox](ICED)
 * [WF - WhiteFox](WF)
+
+# Label Printer
+* [QL-700](QL700)
