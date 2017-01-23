@@ -8,13 +8,15 @@ Most of this information is here only for convenience. It's really only useful i
 
 # System Setup
 ## Arch Linux
-* [Asus x205ta](x205ta_Arch)
+* [Asus x205ta](x205ta_Arch) (old)
+* [HP 14-an013nr](HP_14-an013nr)
 
 # Flashing Adapter
 * [Bus Pirate](BusPirate)
 * [Segger JLink](SeggerJLink)
 
 # Flashing Instructions
+* [K-Type](K-Type)
 * [IC60 - Infinity 60%](IC60)
 * [ICED - Infinity ErgoDox](ICED)
 * [WF - WhiteFox](WF)
