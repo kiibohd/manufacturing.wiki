@@ -25,6 +25,8 @@ Password: flash
    * Make sure Tag-Connect cable is attached to flasher
 2. Plug Micro B cable into flashing station computer
 
+TODO - Label Printer, Network
+
 ### Flashing
 
 1. Plug Tag-Connect cable into K-Type PCB, it only goes one way.
