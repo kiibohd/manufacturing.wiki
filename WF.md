@@ -26,7 +26,7 @@ Password: flash
 
 ### Flashing
 
-1. Plug Tag-Connect cable into ICED PCB, it only goes one way.
+1. Plug Tag-Connect cable into WhiteFox PCB, it only goes one way.
 
 Enter the following command, then press Enter.
 
