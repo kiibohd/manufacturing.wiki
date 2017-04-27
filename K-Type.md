@@ -17,9 +17,10 @@ This wiki details how to flash the production bootloader and firmware onto a bla
 
 Start up, flashing station. Wait till you see the login screen, press Enter.
 
+```
 Username: flash
-
 Password: flash
+```
 
 1. Plug USB of flasher into flashing station computer
    * Make sure Tag-Connect cable is attached to flasher
