@@ -9,7 +9,7 @@ This wiki details how to flash the production bootloader and firmware onto a bla
   - Minimum 3 USB ports (or USB hub)
 * Flasher (e.g. [Bus Pirate](BusPirate))
 * USB 2.0 A to Type C cable
-* Label Printer (e.g. [QL-700](QL700))
+* Label Printer (e.g. [QL-700](QL-700))
 
 ## Quick Instructions
 
