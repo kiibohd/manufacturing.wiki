@@ -19,3 +19,15 @@ Next, this is important. Let the OS boot. There will be a message asking you whe
 # Manufacturing Setup
 
 # Upgrades
+
+Upgrades are relatively straight-forward.
+
+1. Make sure flashing station is connected to the internet (e.g. plug in ethernet cable)
+2. Download `*.tar.xz` files onto a USB stick. Make stick is clean first (no files on it).
+3. Turn on flashing station and login.
+4. Plug USB stick into flashing station and mount it
+   * `sudo mount /dev/sdb1 /mnt/usb`
+   * `cd /mnt/usb`
+5. Install updates
+   * `sudo pacman -U *.tar.xz`
+6. Update is finished (no errors should occur).
