@@ -2,6 +2,7 @@ This wiki describes how to setup an [HP 14-an013nr](https://www.amazon.com/gp/pr
 
 Unlike the [Asus X205TA](x205ta_Arch) this is much more straight-forward and everything works out of the box with a standard install.
 
+
 # Prep
 
 You'll need to disable the UEFI authentication. To do this you'll need to go into the BIOS (press Esc during boot, then F10 to select the BIOS setup).
@@ -12,11 +13,53 @@ Now set **Secure Boot** to Disabled.
 
 Next, this is important. Let the OS boot. There will be a message asking you whether you wanted to disable secure boot. Agree, let the OS boot. And now you're ready to install Linux using UEFI.
 
+
 # Imaging
+
+* Boot system using [Arch Linux](https://www.archlinux.org/download/) [USB stick](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
+* Mount USB stick with system image (usually `/dev/sdc`)
+```bash
+mkdir -p /media/usb
+mount /dev/sdc1 /media/usb
+```
+* Copy system image to main disk (this takes a while)
+```bash
+xz -d -c <your image>.img.xz | dd of=/dev/sda status=progress
+```
+* Next we need to setup EFI grub (most of the steps are done already)
+```bash
+mount /dev/sda2 /mnt
+mount /dev/sda1 /mnt/boot
+arch-chroot
+grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=grub
+```
+* Reboot the system, it should boot to the newly installed OS
+
 
 # System Setup
 
-# Manufacturing Setup
+```
+Username: flash
+Password: flash
+```
+
+The system is mostly setup. However there are a couple things you may want to do.
+* Make sure the ethernet port is monitored correctly.
+  - Sometimes the device location changes. You'll need to update systemd and netctl.
+```bash
+sudo cp -f /etc/netctl/enp1s0 /etc/netctl/enp2s0
+# Edit /etc/netctl/enp2s0 (change enp1s0 to enp2s0)
+sudo systemctl start netctl-ifplugd@enp2s0@service
+sudo systemctl enable netctl-ifplugd@enp2s0@service
+# Plug in ethernet cable with DHCP
+# Then check to see if you get an ip
+ip addr
+```
+* Use wifi for networking (ethernet is better, more reliable, faster)
+```bash
+sudo wifi-menu
+```
+
 
 # Upgrades
 
@@ -31,3 +74,5 @@ Upgrades are relatively straight-forward.
 5. Install updates
    * `sudo pacman -U *.tar.xz`
 6. Update is finished (no errors should occur).
+
+You can also use SSH if you have a system with the files you need.
