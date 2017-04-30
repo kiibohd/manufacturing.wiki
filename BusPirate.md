@@ -16,8 +16,14 @@ There are two main versions of the Bus Pirate. Make, in general this wiki deals 
 
 ## Assembly
 
+### Old v3 Bus Pirate (SparkFun)
 ![](https://farm1.staticflickr.com/305/19543739091_c6c4e80f7e_k.jpg)
 ![](https://farm1.staticflickr.com/565/20630715220_c39024982f_k.jpg)
+
+### v3.6 Bus Pirate
+**Note**: The key'd connector is flipped in comparison to the v3
+![](https://c1.staticflickr.com/3/2840/34343692495_3b350263fa_k.jpg)
+![](https://c1.staticflickr.com/3/2827/34343703045_14f3d3682e_k.jpg)
 
 ## Features
 
