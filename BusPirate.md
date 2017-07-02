@@ -4,7 +4,32 @@ Unfortunately, while the device is inexpensive, additional parts are required th
 There are two main versions of the Bus Pirate. Make, in general this wiki deals with the [Spark Fun variant](https://www.sparkfun.com/products/9544).
 (The other variants will still work, but some connectors may need to be reversed)
 
-# Parts
+# Parts v2
+
+* 1x [Bus Pirate](https://www.sparkfun.com/products/9544)
+* 1x [USB 2.0 Mini-B Cable](http://www.monoprice.com/Product?c_id=103&cp_id=10303&cs_id=1030302&p_id=107&seq=1&format=2)
+* 1x [TC2050-IDC Cable](http://www.tag-connect.com/TC2050-IDC)
+* Custom Adapter
+  * 1x [Input Club Tag-Connect SWD/JTAG Adapter v2](https://oshpark.com/shared_projects/5R2Xzady)
+  * 1-2x [Male keyed ribbon connector](http://www.digikey.com/product-detail/en/0/S9194-ND)
+  * 1-2x [Female keyed ribbon connector](https://www.digikey.com/product-detail/en/sullins-connector-solutions/SBH11-PBPC-D05-ST-BK/S9169-ND/1990062)
+
+**Note**: You may optionally solder multiple connectors if you want to support more than one buspirate and/or JTAG and SWD.
+
+## Assembly
+
+TODO
+
+## Features
+
+* SWD and JTAG (require separate plugs)
+* Can be configured as a UART (Output only) bridge to read debug messages using the SWD plug
+* Tested working on Windows/Linux/Mac
+
+
+# Parts v1
+
+**You should try to use the v2 adapter if possible, supports jtag**
 
 * 1x [Bus Pirate](https://www.sparkfun.com/products/9544)
 * 1x [USB 2.0 Mini-B Cable](http://www.monoprice.com/Product?c_id=103&cp_id=10303&cs_id=1030302&p_id=107&seq=1&format=2)
@@ -31,6 +56,6 @@ There are two main versions of the Bus Pirate. Make, in general this wiki deals 
 * Can be configured as a UART (Output only) bridge to read debug messages
 * Tested working on Windows/Linux/Mac
 
-### Notes
+# Notes
 
 * Arch Linux [usage details](https://wiki.archlinux.org/index.php/Bus_pirate)
