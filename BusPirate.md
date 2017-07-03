@@ -18,7 +18,22 @@ There are two main versions of the Bus Pirate. Make, in general this wiki deals 
 
 ## Assembly
 
-TODO
+### Old v3 Bus Pirate (SparkFun)
+![](https://farm5.staticflickr.com/4210/35697370875_c3e6c994d0_o.jpg)
+![](https://farm5.staticflickr.com/4102/35697374985_ce2d595ebf_o.jpg)
+**SWD**
+![](https://farm5.staticflickr.com/4258/35658182746_da6d953d93_o.jpg)
+**JTAG**
+![](https://farm5.staticflickr.com/4160/35658180016_0f218d4a8a_o.jpg)
+
+### v3.6 Bus Pirate
+Example with only JTAG connector soldered (SWD is also supported)
+![](https://farm5.staticflickr.com/4238/35528609592_d952edb9a7_o.jpg)
+![](https://farm5.staticflickr.com/4006/34888066393_e5f70bef5a_o.jpg)
+![](https://farm5.staticflickr.com/4167/34856660794_a0f062a795_o.jpg)
+**JTAG**
+![](https://farm5.staticflickr.com/4259/35528614432_1d2e4afe52_o.jpg)
+
 
 ## Features
 
