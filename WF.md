@@ -61,9 +61,9 @@ If the flashing was not successful and error message will be shown. Sometimes th
 ![](https://c1.staticflickr.com/3/2872/34269457971_21bbe2fea4_k.jpg)
 ![](https://c1.staticflickr.com/5/4170/34269458761_cb0fc7371e_k.jpg)
 
-#### Bus Pirate - TODO
-![](https://c1.staticflickr.com/3/2840/34343692495_3b350263fa_k.jpg)
-![](https://c1.staticflickr.com/3/2863/34302736156_5d9f56c95f_k.jpg)
+#### Bus Pirate
+![](https://farm5.staticflickr.com/4238/35528609592_d952edb9a7_o.jpg)
+![](https://farm5.staticflickr.com/4099/35310508400_43ac7ba7a8_o.jpg)
 
 #### Laptop
 ![](https://c1.staticflickr.com/3/2882/33590099913_4315ab5a8f_k.jpg)
@@ -85,21 +85,20 @@ If the flashing was not successful and error message will be shown. Sometimes th
 ![](https://c1.staticflickr.com/3/2941/34185782202_455c265f93_k.jpg)
 
 ### Flashing
-#### Setup - TODO
-![](https://c1.staticflickr.com/5/4177/33502188234_0bd72295e0_k.jpg)
-![](https://c1.staticflickr.com/3/2917/34185662942_743a7d62b6_k.jpg)
-![](https://c1.staticflickr.com/3/2821/34185718862_af9e8adf02_k.jpg)
-![](https://c1.staticflickr.com/3/2858/34185720062_ab689a3095_k.jpg)
+#### Setup
+![](https://farm5.staticflickr.com/4187/34888116393_1b3619e5c0_o.jpg)
+![](https://farm5.staticflickr.com/4241/34888122073_9e8dfd3c3d_o.jpg)
+![](https://farm5.staticflickr.com/4052/34888140143_a1822c783e_o.jpg)
+![](https://farm5.staticflickr.com/4064/35697481825_d4cb57b3f4_o.jpg)
 
-#### Flashing - TODO
-![](https://c1.staticflickr.com/5/4177/33590161303_1c445fd854_k.jpg)
-![](https://c1.staticflickr.com/5/4191/33590162613_71fd26d24c_k.jpg)
-![](https://c1.staticflickr.com/5/4168/34269497231_174b986d81_k.jpg)
-![](https://c1.staticflickr.com/5/4185/34269503561_af099f176b_k.jpg)
-![](https://c1.staticflickr.com/3/2885/34241144742_57ab0cb41e_k.jpg)
-![](https://c1.staticflickr.com/5/4168/34015559790_63070406ac_k.jpg)
+#### Flashing
+![](https://farm5.staticflickr.com/4128/34856795594_25b7dde649_o.jpg)
+![](https://farm5.staticflickr.com/4140/35658381866_7234a8b730_o.jpg)
+![](https://farm5.staticflickr.com/4042/35658384806_f2ec1d03f9_o.jpg)
+![](https://farm5.staticflickr.com/4137/35658388216_7ba127abc9_o.jpg)
+![](https://farm5.staticflickr.com/4167/34856832704_db6873018b_o.jpg)
 
-#### Label - TODO
-![](https://c1.staticflickr.com/3/2811/34185782312_c3f36ecd4f_k.jpg)
-![](https://c1.staticflickr.com/3/2912/33502229214_7f0ac42b8f_k.jpg)
-![](https://c1.staticflickr.com/3/2856/33502236844_45e42a0765_k.jpg)
+#### Label
+![](https://farm5.staticflickr.com/4269/35658300876_76b44efa7f_o.jpg)
+![](https://farm5.staticflickr.com/4289/35566959171_a7b51bb6cf_o.jpg)
+![](https://farm5.staticflickr.com/4055/35528638542_ccbf09fcf6_o.jpg)
