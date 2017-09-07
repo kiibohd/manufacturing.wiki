@@ -11,6 +11,9 @@ Most of this information is here only for convenience. It's really only useful i
 * [Asus x205ta](x205ta_Arch) (old)
 * [HP 14-an013nr](HP_14-an013nr)
 
+# Upgrades
+* [Arch Linux](ArchLinuxUpgrades)
+
 # Flashing Adapter
 * [Bus Pirate](BusPirate)
 * [Segger JLink](SeggerJLink)
