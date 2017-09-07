@@ -1,5 +1,3 @@
-# Arch Linux Upgrades
-
 This wiki describes how to update the manufacturing bundle on an Arch Linux flashing station.
 
 ## Prerequisites
