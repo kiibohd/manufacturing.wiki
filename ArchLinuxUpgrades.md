@@ -23,7 +23,7 @@ sudo mount /dev/sdb1 /mnt/usb
 cd /mnt/usb
 ```
 6. Update flashing station using update package
-   * It should look something like `kiibohd-manufacturing-r44.ede3e89-1-x86_64.pkg.tar.xz`
+   * It should look something like `kiibohd-manufacturing-r53.966f042-1-x86_64.pkg.tar.xz`
 ```bash
 sudo pacman -U <name of your update package> --noconfirm
 ```
@@ -92,14 +92,14 @@ Net Upgrade Size:       1.47 MiB
 [flash@ICFlasher2017 ~]$ cd /mnt/usb
 
 [flash@ICFlasher2017 usb]$ ls
-kiibohd-manufacturing-r44.ede3e89-1-x86_64.pkg.tar.xz
+kiibohd-manufacturing-r53.966f042-1-x86_64.pkg.tar.xz
 
-[flash@ICFlasher2017 usb]$ sudo pacman -U kiibohd-manufacturing-r44.ede3e89-1-x86_64.pkg.tar.xz --noconfirm
+[flash@ICFlasher2017 usb]$ sudo pacman -U kiibohd-manufacturing-r53.966f042-1-x86_64.pkg.tar.xz --noconfirm
 loading packages...
 resolving dependencies...
 looking for conflicting packages...
 
-Packages (1) kiibohd-manufacturing-r44.ede3e89-1
+Packages (1) kiibohd-manufacturing-r53.966f042-1-x86_64
 
 Total Installed Size:  122.80 MiB
 Net Upgrade Size:       -0.09 MiB
