@@ -6,10 +6,9 @@ This wiki details how to flash the production bootloader and firmware onto a bla
 
 * Computer ([Flashing station](HP_14-an013nr))
   - Manufacturing tools installed
-  - Minimum 3 USB ports (or USB hub)
+  - 2 USB ports (or USB hub)
 * Flasher (e.g. [Bus Pirate](BusPirate))
 * USB 2.0 A to Type C cable
-* Label Printer (e.g. [QL-700](QL-700))
 
 ## Quick Instructions
 
@@ -28,11 +27,6 @@ Password: flash
    * DHCP (ipv4) is required
    * Wireless is possible/working but not recommended
       - `sudo wifi-menu`
-3. Plug USB cable of label printer into flashing station computer
-   * Label printer requires external power connection
-      - Make sure you have the correct voltage, 110V or 220V (printers are sensitive to this).
-   * Turn printer on (press power button)
-   * Turn off Editor-Lite mode (if light Editor-Lite led is on) by pressing the small button 
 
 
 ### Flashing
@@ -47,9 +41,9 @@ Enter the following command, then press Enter.
 KIRA.flash
 ```
 
-If a label prints out, then the flashing was successful.
+If leds flash all white (then solid), then the flashing was successful.
 
-If the flashing was not successful and error message will be shown. Sometimes the label printer will shut off automatically, the flashing process will pause until the printer is turned on (it will then proceed with the flashing process).
+If the flashing was not successful and error message will be shown.
 
 
 ## Detailed Instructions
@@ -62,38 +56,19 @@ If the flashing was not successful and error message will be shown. Sometimes th
 ![](https://c1.staticflickr.com/3/2872/34269457971_21bbe2fea4_k.jpg)
 ![](https://c1.staticflickr.com/5/4170/34269458761_cb0fc7371e_k.jpg)
 
-#### Bus Pirate
-![](https://c1.staticflickr.com/3/2840/34343692495_3b350263fa_k.jpg)
-![](https://c1.staticflickr.com/3/2863/34302736156_5d9f56c95f_k.jpg)
 
 #### Laptop
-![](https://c1.staticflickr.com/3/2882/33590099913_4315ab5a8f_k.jpg)
-![](https://c1.staticflickr.com/5/4180/34015502320_84dd28303d_k.jpg)
 ![](https://c1.staticflickr.com/5/4167/33590102383_994f5a2ecf_k.jpg)
 ![](https://c1.staticflickr.com/5/4182/34015505230_a44d2485da_k.jpg)
 ![](https://c1.staticflickr.com/3/2816/34213175661_24f47a06a4_k.jpg)
 ![](https://c1.staticflickr.com/3/2870/34185794022_073ca7d51a_k.jpg)
 
-#### Label Printer
-![](https://c1.staticflickr.com/3/2863/34302852196_3864a7fd02_k.jpg)
-![](https://c1.staticflickr.com/3/2839/34343818405_cdb915836a_k.jpg)
-![](https://c1.staticflickr.com/3/2832/34343821145_2b1821d443_k.jpg)
-![](https://c1.staticflickr.com/5/4158/33502299834_a1c72dfa63_k.jpg)
-![](https://c1.staticflickr.com/5/4178/33502300874_6f3de9b575_k.jpg)
-![](https://c1.staticflickr.com/3/2835/33502308924_36609fd915_k.jpg)
-![](https://c1.staticflickr.com/3/2865/33502304494_9c4e66d91f_k.jpg)
-![](https://c1.staticflickr.com/3/2887/34185779642_33a7b1f2fa_k.jpg)
-![](https://c1.staticflickr.com/3/2941/34185782202_455c265f93_k.jpg)
 
 ### Flashing
 #### Setup
 TODO
 
 #### Flashing
-TODO
-
-#### Label
-![](https://c1.staticflickr.com/3/2811/34185782312_c3f36ecd4f_k.jpg)
 TODO
 
 #### Check LEDs
