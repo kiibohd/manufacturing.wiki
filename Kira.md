@@ -1,6 +1,6 @@
 # Kira Flashing Instructions
 
-This wiki details how to flash the production bootloader and firmware onto a blank mk20dx256vlh7 Freescale MCU.
+This wiki details how to flash the production bootloader and firmware onto a blank atsam4s8 MCU.
 
 ## Needed Equipment
 
