@@ -6,8 +6,7 @@ This wiki details how to flash the production bootloader and firmware onto a bla
 
 * Computer ([Flashing station](HP_14-an013nr))
   - Manufacturing tools installed
-  - 2 USB ports (or USB hub)
-* Flasher (e.g. [Bus Pirate](BusPirate))
+  - 1 USB port
 * USB 2.0 A to Type C cable
 
 ## Quick Instructions
