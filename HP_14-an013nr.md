@@ -21,6 +21,7 @@ Next, this is important. Let the OS boot. There will be a message asking you whe
 ```bash
 mkdir -p /media/usb
 mount /dev/sdc1 /media/usb
+cd /media/usb
 ```
 * Copy system image to main disk (this takes a while)
 ```bash
@@ -30,7 +31,7 @@ xz -d -c <your image>.img.xz | dd of=/dev/sda status=progress
 ```bash
 mount /dev/sda2 /mnt
 mount /dev/sda1 /mnt/boot
-arch-chroot
+arch-chroot /mnt
 grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=grub
 ```
 * Reboot the system, it should boot to the newly installed OS
